@@ -1,0 +1,6 @@
+{
+  "name": "ChrisTrack",
+  "description": "Geo-verified class attendance platform for Chrisland University with rotating QR codes, accuracy-aware geofencing, and live selfie verification.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
